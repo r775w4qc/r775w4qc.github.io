@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全国茶楼一品阁论坛_茶友交流社区_茶楼品鉴资讯</title>
+<meta name="description" content="全国茶楼一品阁论坛是茶友交流平台，汇集全国茶楼探店品鉴、茶道茶艺分享与茶楼资讯动态，打造真实可信的茶文化社区。">
+<meta name="keywords" content="全国茶楼一品阁论坛,茶楼品鉴,茶友交流,茶道茶艺,茶楼资讯">
+<meta name="author" content="全国茶楼一品阁论坛">
+<link rel="canonical" href="https://www.yipinge-forum.example/">
+<meta property="og:title" content="全国茶楼一品阁论坛_茶友交流社区_茶楼品鉴资讯">
+<meta property="og:description" content="全国茶楼一品阁论坛汇集茶楼探店品鉴、茶道茶艺与茶楼资讯，服务全国茶友。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "全国茶楼一品阁论坛",
+  "url": "https://www.yipinge-forum.example/",
+  "description": "全国茶楼一品阁论坛，茶友交流社区，覆盖茶楼品鉴、茶道茶艺与茶楼资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yipinge-forum.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "全国茶楼一品阁论坛",
+  "url": "https://www.yipinge-forum.example/",
+  "logo": "https://www.yipinge-forum.example/logo.png",
+  "foundingDate": "2016",
+  "areaServed": "CN",
+  "sameAs": [
+    "https://weibo.example/yipinge",
+    "https://www.douban.example/yipinge"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#15503f;
+  --brand-light:#e8f3ef;
+  --accent:#c98a2e;
+  --accent-light:#fbf3e4;
+  --ink:#1c2523;
+  --ink-2:#43514d;
+  --ink-3:#6b7a75;
+  --line:#dbe5e1;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(24,60,50,.08);
+  --shadow-hover:0 10px 30px rgba(24,60,50,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);font-weight:700;}
+h2{font-size:1.55rem;}
+h3{font-size:1.15rem;}
+p{margin:0 0 1em;}
+.container{width:92%;max-width:1160px;margin:0 auto;}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;
+}
+.skip-link:focus{left:8px;top:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.65rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-dark);
+  letter-spacing:.02em;text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#2e8b72,#15503f);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:0 2px 8px rgba(21,80,63,.35);
+  flex:none;
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;padding:0 10px;
+}
+.nav-toggle span{display:block;height:2px;background:var(--brand-dark);border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.site-nav{display:none;}
+.site-nav.open{display:block;}
+.nav-list{
+  list-style:none;margin:0;padding:.4rem 0 1rem;display:flex;flex-direction:column;gap:.2rem;
+}
+.nav-list a{
+  display:block;padding:.55rem .7rem;border-radius:8px;color:var(--ink-2);font-weight:600;font-size:.96rem;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{
+  display:flex;align-items:center;gap:.3rem;border:1px solid var(--line);border-radius:999px;padding:.25rem .25rem .25rem .8rem;background:#fff;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;width:100%;min-width:0;padding:.3rem 0;color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:var(--ink-3);}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;font-size:.85rem;padding:.4rem .85rem;cursor:pointer;font-weight:600;font-family:inherit;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.search-box{width:clamp(120px,34vw,230px);}
+.btn{
+  display:inline-block;border:0;border-radius:999px;padding:.7rem 1.4rem;font-size:.95rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(31,111,92,.3);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none;transform:translateY(-1px);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(105deg,rgba(18,60,49,.94) 0%,rgba(24,80,64,.86) 48%,rgba(24,80,64,.5) 100%),
+    url("https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,9vw,6.5rem) 0 clamp(2.6rem,7vw,5rem);max-width:780px;}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#f4f8f6;
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.85rem,5.2vw,3.05rem);color:#fff;margin-bottom:.5rem;text-shadow:0 2px 18px rgba(0,0,0,.25);}
+.hero .lead{font-size:clamp(1rem,2.2vw,1.18rem);color:#eaf3ef;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:2.2rem;max-width:560px;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.8rem 1rem;backdrop-filter:blur(4px);
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#dbeae4;}
+
+/* Sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{max-width:720px;margin-bottom:1.8rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+
+/* Feature grid */
+.feature-grid{display:grid;grid-template-columns:1fr;gap:1.1rem;}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bfd8d0;}
+.feature-card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature-card h3{margin-bottom:.4rem;}
+.feature-card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.86rem;color:var(--ink-3);margin-bottom:1rem;}
+
+/* Post grid */
+.post-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;}
+.post-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.post-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.post-card .thumb{position:relative;aspect-ratio:16/9;background:var(--brand-light);overflow:hidden;}
+.post-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.post-card:hover .thumb img{transform:scale(1.05);}
+.post-card .badge{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;border:1px solid var(--line);
+}
+.post-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.post-body h3{font-size:1.06rem;margin-bottom:.45rem;}
+.post-body h3 a{color:var(--ink);}
+.post-body h3 a:hover{color:var(--brand);}
+.post-body p{color:var(--ink-2);font-size:.92rem;margin-bottom:.9rem;flex:1;}
+.post-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-3);}
+.post-meta .dot{width:4px;height:4px;border-radius:50%;background:var(--ink-3);display:inline-block;}
+.post-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.liked{background:#fdeaea;border-color:#e9a5a5;color:#b03131;}
+.act.saved{background:var(--accent-light);border-color:var(--accent);color:#8a5b12;}
+
+/* Split sections */
+.split{display:grid;grid-template-columns:1fr;gap:1.6rem;align-items:center;}
+.split .media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split .media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.split .text p{color:var(--ink-2);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.95rem;}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.72rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* Article list */
+.article-list{display:grid;gap:1rem;}
+.article-item{
+  display:grid;grid-template-columns:1fr;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.article-item:hover{border-color:#bfd8d0;transform:translateY(-2px);}
+.article-item h3{font-size:1.04rem;margin-bottom:.35rem;}
+.article-item p{color:var(--ink-2);font-size:.92rem;margin:0 0 .5rem;}
+.article-item .meta{font-size:.82rem;color:var(--ink-3);}
+
+/* Pillars band */
+.pillars{background:linear-gradient(180deg,#eef6f3,#f7faf9);}
+.pillar-grid{display:grid;grid-template-columns:1fr;gap:1rem;}
+.pillar{
+  background:#fff;border-left:4px solid var(--brand);border-radius:10px;padding:1.15rem 1.25rem;box-shadow:var(--shadow);
+}
+.pillar h3{font-size:1.02rem;margin-bottom:.35rem;}
+.pillar p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,5vw,3rem);text-align:center;box-shadow:0 18px 40px rgba(21,80,63,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:#dcece6;max-width:44em;margin:0 auto 1.5rem;}
+.cta .btn-ghost{background:#fff;border-color:transparent;}
+
+/* Footer */
+.site-footer{background:#122e27;color:#c9dcd5;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c9dcd5;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.9rem;color:#a9c2ba;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa9a1;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,140%);
+  background:#122e27;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);z-index:300;transition:transform .3s ease;max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);}
+
+/* Comment box */
+.comment-drawer{
+  border-top:1px dashed var(--line);margin-top:.9rem;padding-top:.9rem;display:none;
+}
+.comment-drawer.open{display:block;}
+.comment-drawer textarea{
+  width:100%;min-height:76px;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.9rem;resize:vertical;background:#fbfdfc;color:var(--ink);
+}
+.comment-drawer .row{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.5rem;}
+.comment-drawer small{color:var(--ink-3);}
+.comment-list{list-style:none;padding:0;margin:.7rem 0 0;display:grid;gap:.5rem;}
+.comment-list li{background:#f4f9f7;border:1px solid var(--line);border-radius:8px;padding:.5rem .75rem;font-size:.88rem;color:var(--ink-2);}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:200;
+  box-shadow:0 6px 20px rgba(21,80,63,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* Media queries */
+@media (min-width:640px){
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .post-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .pillar-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (min-width:900px){
+  .nav-toggle{display:none;}
+  .site-nav{display:block !important;}
+  .nav-list{flex-direction:row;gap:.1rem;padding:0;align-items:center;}
+  .nav-list a{padding:.45rem .7rem;font-size:.92rem;}
+  .header-inner{gap:1.5rem;}
+  .feature-grid{grid-template-columns:repeat(4,1fr);}
+  .post-grid{grid-template-columns:repeat(3,1fr);}
+  .split{grid-template-columns:1.05fr 1fr;gap:2.6rem;}
+  .split.reverse .media{order:2;}
+  .article-item{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr 1fr;}
+  .pillar-grid{grid-template-columns:repeat(3,1fr);}
+  .site-footer{padding:3.2rem 0 1.8rem;}
+}
+@media (min-width:1180px){
+  .nav-list a{font-size:.95rem;}
+  .search-box{width:250px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="全国茶楼一品阁论坛首页">
+      <span class="logo-mark" aria-hidden="true">茶</span>
+      <span>全国茶楼一品阁论坛</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">关于论坛</a></li>
+        <li><a href="#topic">品鉴话题</a></li>
+        <li><a href="#service">茶楼服务</a></li>
+        <li><a href="#guides">茶楼攻略</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" name="q" placeholder="搜索茶楼、茶品、茶友话题" aria-label="输入关键词搜索">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <span class="eyebrow">茶友交流 · 茶楼品鉴 · 茶道茶艺</span>
+      <h1 id="heroTitle">全国茶楼一品阁论坛，与茶友一起品好茶、识好楼</h1>
+      <p class="lead">这里汇集各地茶楼探店笔记、茶品审评心得与茶文化资讯。无论你是刚入门的茶友，还是经营多年的茶馆主人，都能在一品阁论坛找到可信赖的交流圈与实用参考。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#topic">浏览热门品鉴话题</a>
+        <a class="btn btn-ghost" href="#join">发布我的品茶笔记</a>
+      </div>
+      <div class="hero-stats" role="list">
+        <div role="listitem"><strong>43,600+</strong><span>注册茶友成员</span></div>
+        <div role="listitem"><strong>1,280+</strong><span>茶楼品鉴记录</span></div>
+        <div role="listitem"><strong>31 个省区</strong><span>覆盖城市茶楼</span></div>
+        <div role="listitem"><strong>9 年</strong><span>持续运营时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / pillars -->
+  <section id="about" class="pillars" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">About The Forum</span>
+        <h2 id="aboutTitle">一杯茶背后的论坛生态：真实、克制、乐于分享</h2>
+        <p>全国茶楼一品阁论坛自 2016 年上线以来，坚持“先品再评、以实为据”的交流原则。论坛不做夸张宣传，只记录真实的茶汤感受、茶楼环境与服务细节，让每一次选择都有据可依。</p>
+      </div>
+
+      <div class="pillar-grid">
+        <article class="pillar">
+          <h3>品鉴记录可复核</h3>
+          <p>每条品鉴帖都鼓励标注茶类、水温、投茶量、冲泡器具与出汤节奏，方便后来者按相同条件复现，减少“好喝但说不清”的模糊评价。</p>
+        </article>
+        <article class="pillar">
+          <h3>地区茶楼档案</h3>
+          <p>论坛按城市整理茶楼档案，覆盖包厢规模、茶位费区间、可点茶类、停车与地铁距离等实用信息，帮助茶友在出行前完成基本判断。</p>
+        </article>
+        <article class="pillar">
+          <h3>茶友互助答疑</h3>
+          <p>新茶友关于醒茶、存茶、买茶避坑的疑问，由资深成员轮值答疑。论坛只给出经验参考，不替代专业检测，也不承诺绝对结论。</p>
+        </article>
+        <article class="pillar">
+          <h3>茶楼经营交流</h3>
+          <p>面向茶馆主理人的板块讨论菜单结构、茶叶采购、空间动线与会员维护，分享茶楼在淡旺季之间的运营取舍与成本控制思路。</p>
+        </article>
+        <article class="pillar">
+          <h3>茶艺与茶席</h3>
+          <p>茶席布置、器皿搭配、水线控制等话题长期更新，既有入门步骤，也有进阶细节，帮助茶友在家里也能享受一段安静的冲泡时光。</p>
+        </article>
+        <article class="pillar">
+          <h3>社区秩序与边界</h3>
+          <p>论坛对广告、刷评与虚假探店零容忍。所有质疑与纠正都开放讨论，但要求对事不对人，保持理性与基本的礼节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topic filter -->
+  <section id="topic" aria-labelledby="topicTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Hot Discussions</span>
+        <h2 id="topicTitle">热门品鉴话题：来自全国各地茶友的真实分享</h2>
+        <p>以下内容由论坛编辑部与成员共同维护，可按标签筛选。每篇都附带品鉴条件与个人观点，供你结合自身口味参考。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="话题标签筛选">
+        <button class="tag-btn active" type="button" data-filter="all">全部话题</button>
+        <button class="tag-btn" type="button" data-filter="qulou">茶楼探店</button>
+        <button class="tag-btn" type="button" data-filter="pinjian">茶品品鉴</button>
+        <button class="tag-btn" type="button" data-filter="chayi">茶道茶艺</button>
+        <button class="tag-btn" type="button" data-filter="cunfang">茶叶储存</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前显示全部话题，共 6 篇精选内容。</p>
+
+      <div class="post-grid" id="postGrid">
+
+        <article class="post-card" data-tag="qulou" data-title="杭州西湖边茶楼夜访">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=70" alt="杭州西湖边茶楼内的木质茶桌与茶具陈设" loading="lazy" width="800" height="450">
+            <span class="badge">茶楼探店</span>
+          </div>
+          <div class="post-body">
+            <h3><a href="#topic">杭州西湖边茶楼夜访：竹影窗前三道龙井的层次变化</a></h3>
+            <p>靠窗包厢安静度不错，三人茶位人均在八十元上下。三道龙井从鲜爽到豆香渐显，第三道依然留在口腔，属于可反复到访的茶楼。</p>
+            <div class="post-meta"><span>茶友「江南一盏」</span><span class="dot"></span><span>12月1日</span></div>
+            <div class="post-actions">
+              <button class="act like-btn" type="button" data-count="36">👍 <span>36</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act comment-btn" type="button" aria-expanded="false">💬 评论</button>
+            </div>
+            <div class="comment-drawer">
+              <textarea placeholder="说说你对这家茶楼的印象（最多 200 字）" aria-label="评论内容"></textarea>
+              <div class="row">
+                <small>文明交流，禁止广告与人身攻击。</small>
+                <button class="btn btn-primary" type="button" style="padding:.45rem 1rem;font-size:.85rem;" onclick="submitComment(this)">发布评论</button>
+              </div>
+              <ul class="comment-list">
+                <li><strong>茶友「青瓷」：</strong>第二道出汤时间再短十秒，豆香会更干净。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tag="pinjian" data-title="武夷岩茶肉桂山场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="白瓷杯中冲泡的武夷岩茶肉桂茶汤与盖碗" loading="lazy" width="800" height="450">
+            <span class="badge">茶品品鉴</span>
+          </div>
+          <div class="post-body">
+            <h3><a href="#topic">武夷岩茶肉桂山场对比：三坑两涧与外围山场的差异体会</a></h3>
+            <p>同样的盖碗与投茶量，岩韵厚的茶汤收口更圆，外围山场在第四道后衰减明显。笔记里记录了每一道的水温与浸泡秒数。</p>
+            <div class="post-meta"><span>茶友「岩骨书生」</span><span class="dot"></span><span>11月28日</span></div>
+            <div class="post-actions">
+              <button class="act like-btn" type="button" data-count="54">👍 <span>54</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act comment-btn" type="button" aria-expanded="false">💬 评论</button>
+            </div>
+            <div class="comment-drawer">
+              <textarea placeholder="说说你的冲泡经验" aria-label="评论内容"></textarea>
+              <div class="row">
+                <small>欢迎补充山场信息与口感描述。</small>
+                <button class="btn btn-primary" type="button" style="padding:.45rem 1rem;font-size:.85rem;" onclick="submitComment(this)">发布评论</button>
+              </div>
+              <ul class="comment-list">
+                <li><strong>茶友「半盏」：</strong>这个对比很实用，建议加一张叶底图。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tag="chayi" data-title="冬日围炉煮茶茶席">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=70" alt="茶席上摆放的陶壶、茶杯与煮茶炭炉" loading="lazy" width="800" height="450">
+            <span class="badge">茶道茶艺</span>
+          </div>
+          <div class="post-body">
+            <h3><a href="#topic">冬日围炉煮茶茶席：一炉一壶三杯的温度与节奏</a></h3>
+            <p>陶壶煮老白茶要留意水量与火候，茶席留白比繁复器皿更能让人安静。文中给出了适合新手的一小时茶席时间表。</p>
+            <div class="post-meta"><span>茶友「木叶」</span><span class="dot"></span><span>11月24日</span></div>
+            <div class="post-actions">
+              <button class="act like-btn" type="button" data-count="41">👍 <span>41</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act comment-btn" type="button" aria-expanded="false">💬 评论</button>
+            </div>
+            <div class="comment-drawer">
+              <textarea placeholder="分享你的茶席布置心得"></textarea>
+              <div class="row">
+                <small>建议注明使用的器皿材质。</small>
+                <button class="btn btn-primary" type="button" style="padding:.45rem 1rem;font-size:.85rem;" onclick="submitComment(this)">发布评论</button>
+              </div>
+              <ul class="comment-list">
+                <li><strong>茶友「阿清」：</strong>炭炉一定注意通风，安全第一。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tag="cunfang" data-title="茶叶家庭储存">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=70" alt="紫砂茶叶罐中存放的干茶叶与密封袋" loading="lazy" width="800" height="450">
+            <span class="badge">茶叶储存</span>
+          </div>
+          <div class="post-body">
+            <h3><a href="#topic">茶叶家庭储存指南：绿茶冷藏、岩茶回润、普洱通风的边界</a></h3>
+            <p>储存的本质是控制温度、湿度与异味。不同茶类的含水率与转化需求不同，一刀切的“全部冷藏”并不可取。</p>
+            <div class="post-meta"><span>茶友「存茶十年」</span><span class="dot"></span><span>11月19日</span></div>
+            <div class="post-actions">
+              <button class="act like-btn" type="button" data-count="47">👍 <span>47</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act comment-btn" type="button" aria-expanded="false">💬 评论</button>
+            </div>
+            <div class="comment-drawer">
+              <textarea placeholder="聊聊你家的存茶方式"></textarea>
+              <div class="row">
+                <small>可附湿度计读数。</small>
+                <button class="btn btn-primary" type="button" style="padding:.45rem 1rem;font-size:.85rem;" onclick="submitComment(this)">发布评论</button>
+              </div>
+              <ul class="comment-list">
+                <li><strong>茶友「北方客」：</strong>干燥地区确实不需要额外抽湿。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tag="qulou" data-title="成都老茶馆盖碗茶">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=70" alt="成都老街茶馆竹椅上摆放的盖碗茶与茶壶" loading="lazy" width="800" height="450">
+            <span class="badge">茶楼探店</span>
+          </div>
+          <div class="post-body">
+            <h3><a href="#topic">成都老茶馆午后盖碗茶：竹椅、天井与续水的节奏感</a></h3>
+            <p>老茶馆的魅力在于慢，茶位价格亲民，适合第一次体验茶楼文化的朋友。文中整理了避开高峰的时段建议。</p>
+            <div class="post-meta"><span>茶友「蓉城茶客」</span><span class="dot"></span><span>11月15日</span></div>
+            <div class="post-actions">
+              <button class="act like-btn" type="button" data-count="38">👍 <span>38</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act comment-btn" type="button" aria-expanded="false">💬 评论</button>
+            </div>
+            <div class="comment-drawer">
+              <textarea placeholder="推荐你所在城市的老茶馆"></textarea>
+              <div class="row">
+                <small>探访前建议电话确认营业时间。</small>
+                <button class="btn btn-primary" type="button" style="padding:.45rem 1rem;font-size:.85rem;" onclick="submitComment(this)">发布评论</button>
+              </div>
+              <ul class="comment-list">
+                <li><strong>茶友「慢半拍」：</strong>下午三点后光线最好。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-tag="pinjian" data-title="白茶品鉴对比">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=70" alt="透明玻璃杯中舒展的白茶叶片与浅色茶汤" loading="lazy" width="800" height="450">
+            <span class="badge">茶品品鉴</span>
+          </div>
+          <div class="post-body">
+            <h3><a href="#topic">白茶品鉴入门：白毫银针、白牡丹与寿眉的香型差异</a></h3>
+            <p>银针细毫带来毫香与清甜，白牡丹花香更显，寿眉年份感与木质感更强。新手可从白牡丹入手，容错率更高。</p>
+            <div class="post-meta"><span>茶友「云白」</span><span class="dot"></span><span>11月10日</span></div>
+            <div class="post-actions">
+              <button class="act like-btn" type="button" data-count="52">👍 <span>52</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+              <button class="act comment-btn" type="button" aria-expanded="false">💬 评论</button>
+            </div>
+            <div class="comment-drawer">
+              <textarea placeholder="说说你更喜欢哪一类白茶"></textarea>
+              <div class="row">
+                <small>请尽量避免绝对化表述。</small>
+                <button class="btn btn-primary" type="button" style="padding:.45rem 1rem;font-size:.85rem;" onclick="submitComment(this)">发布评论</button>
+              </div>
+              <ul class="comment-list">
+                <li><strong>茶友「福鼎小陈」：</strong>新茶建议放两周再喝，口感更稳。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="result-hint" id="emptyHint" hidden>没有匹配的话题，试试其他标签或换个关键词。</p>
+    </div>
+  </section>
+
+  <!-- Service split -->
+  <section id="service" aria-labelledby="serviceTitle">
+    <div class="container">
+      <div class="split">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1541370976299-4d24ebf7f2b4?auto=format&fit=crop&w=900&q=70" alt="茶楼包厢内的木质茶台与茶艺师正在斟茶" loading="lazy" width="900" height="675">
+        </div>
+        <div class="text">
+          <span class="kicker" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.5rem;">Teahouse Service</span>
+          <h2 id="serviceTitle">茶楼服务怎么选：从茶单结构到包厢体验的判断要点</h2>
+          <p>在一品阁论坛的茶楼档案里，我们把“服务”拆成看得见、比得上的细节。茶楼之间的差异往往不在装修，而在茶单是否清晰、续水是否勤快、服务员能否说清茶品来源。</p>
+          <ul class="check-list">
+            <li>茶单标注茶类、产区、年份与冲泡方式，避免只写“精品”而不说明来源。</li>
+            <li>包厢按时收费还是按茶位收费，是否有最低消费，进店前应当问清。</li>
+            <li>茶具清洁与更换频率，直接影响后续茶汤的纯正度。</li>
+            <li>可自带茶与否、是否收取冲泡服务费，属于常见的茶楼规则。</li>
+            <li>雨天、节假日的高峰等待时间，建议提前预约并确认保留时长。</li>
+          </ul>
+          <p style="margin-top:1.2rem;">论坛每月整理一次“茶楼服务细节清单”，由各地茶友补充更新。我们发现，坦诚说明规则、主动提供小份试泡的茶楼，长期口碑往往更稳。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guides list -->
+  <section id="guides" aria-labelledby="guidesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Tea Guides</span>
+        <h2 id="guidesTitle">茶楼攻略与茶友经验：把一顿茶喝得明白</h2>
+        <p>攻略的价值在于减少试错。以下内容来自论坛长期沉淀的实操笔记，按新手友好度排序。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article-item">
+          <div>
+            <h3>第一次进茶楼怎么点单：三步确定茶品与预算</h3>
+            <p>先看茶类大方向（绿、白、黄、青、红、黑），再确认冲泡方式，最后比对茶位与包厢费用。新手不必追求最贵，选一款熟悉的茶类更容易判断茶楼的水准。</p>
+            <div class="meta">茶楼攻略 · 阅读指南 · 约 6 分钟</div>
+          </div>
+        </article>
+        <article class="article-item">
+          <div>
+            <h3>茶汤涩感从哪里来：水温、浸泡与投茶量的三角关系</h3>
+            <p>同样的茶，水温升高十度、浸泡延长十秒，涩感就可能明显上升。论坛成员通过记录变量，整理出一套适合家庭冲泡的参考区间。</p>
+            <div class="meta">茶品品鉴 · 实操笔记 · 约 5 分钟</div>
+          </div>
+        </article>
+        <article class="article-item">
+          <div>
+            <h3>茶楼包厢与散座的取舍：社交、安静度与费用的平衡</h3>
+            <p>商务谈事更适合包厢，独自品茶选散座更自在。论坛建议先确认包厢的隔音、空调与灯光，再决定是否长坐。</p>
+            <div class="meta">茶楼探店 · 场景选择 · 约 4 分钟</div>
+          </div>
+        </article>
+        <article class="article-item">
+          <div>
+            <h3>茶楼常见器皿识别：盖碗、紫砂、玻璃杯各适合什么茶</h3>
+            <p>盖碗便于闻香与观察叶底，紫砂聚香但容易串味，玻璃杯适合观赏绿茶与花草茶。选对器皿，茶汤表现会更接近茶本身的样子。</p>
+            <div class="meta">茶道茶艺 · 入门识别 · 约 5 分钟</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reverse split -->
+  <section id="culture" aria-labelledby="cultureTitle">
+    <div class="container">
+      <div class="split reverse">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1517414208890-0c7ed3c1ff4b?auto=format&fit=crop&w=900&q=70" alt="茶艺师用长嘴壶向白瓷杯中注水，茶汤呈淡金色" loading="lazy" width="900" height="675">
+        </div>
+        <div class="text">
+          <span class="kicker" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.5rem;">Tea Culture</span>
+          <h2 id="cultureTitle">一品阁论坛的茶文化观：慢下来，但不含糊</h2>
+          <p>论坛里讨论最多的问题，往往不是“哪款茶最贵”，而是“这一泡为什么好”。我们倡导把注意力放回茶汤本身：看叶底是否舒展，闻香气是否干净，感受回甘是否持久。</p>
+          <p>茶文化不是玄学。它可以是茶楼午后的一次续水，是朋友之间交换的一小包茶样，是记录本上写下的水温与秒数。一品阁论坛把这些细碎的经验收集起来，让茶友之间形成可交流、可验证的共识。</p>
+          <p>我们也尊重不同地域的饮茶习惯：有的地方讲究浓酽，有的地方偏好清淡。论坛不设唯一标准，只要求描述准确、观点诚实、尊重差异。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于全国茶楼一品阁论坛的常见问题</h2>
+        <p>以下问题由新成员的高频提问整理而来，如仍有疑问，可在社区入口留言。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>加入全国茶楼一品阁论坛需要付费吗？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>论坛的浏览与基础发帖完全免费。成员可通过持续分享品鉴笔记积累贡献值，用于解锁部分茶楼档案的细化信息，不存在强制付费或会员门槛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>论坛上的茶楼评价可信吗？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>所有评价均为茶友个人体验，论坛会标注发布时间与地区，并对明显广告内容进行清理。由于口味存在差异，建议结合多条记录交叉判断，不要只依据单篇内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>我可以发布自己经营的茶楼信息吗？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以，但需在茶楼经营交流板块如实发布，并标注经营身份。论坛不接受伪装成普通茶友的软文推广，违规内容将被删除并限制账号权限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>品鉴笔记需要写哪些内容才更受欢迎？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>建议包含茶品名称与年份、投茶量、水温、器具、浸泡时间以及各泡的主要感受。若能附上茶楼环境与服务细节，对后来者的参考价值会更高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>论坛如何保护发布者的信息安全？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>论坛默认隐藏成员的联系方式与注册邮箱，仅展示公开昵称。对于涉及具体门店争议的内容，我们会优先进行核实与沟通，必要时做模糊化处理，避免影响正常经营。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>可以在论坛交换或交易茶叶吗？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>论坛仅支持茶样交流的经验讨论，不提供交易担保与在线支付。涉及金额较大的交易请自行核实对方资质，论坛不对线下交易结果承担责任。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="joinTitle">把你的那一杯茶，写进一品阁论坛</h2>
+        <p>无论是街角小店的一盏清茶，还是茶席上的一次完整冲泡，都值得被记录。加入全国茶楼一品阁论坛，和四万多位茶友一起积累属于中文茶圈的品鉴档案。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1.2rem;">
+          <button class="btn btn-primary" type="button" onclick="showToast('投稿入口已打开，欢迎提交你的品茶笔记')">我要投稿</button>
+          <button class="btn btn-ghost" type="button" onclick="copyLink()">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footerTitle">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 id="footerTitle">全国茶楼一品阁论坛</h4>
+        <p>面向全国茶友的茶楼交流社区，记录真实品鉴、分享茶道茶艺、传递茶楼资讯。先品再评，以实为据，让每一杯茶都有据可依。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于论坛</a></li>
+          <li><a href="#topic">品鉴话题</a></li>
+          <li><a href="#service">茶楼服务</a></li>
+          <li><a href="#guides">茶楼攻略</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#topic">茶楼探店</a></li>
+          <li><a href="#topic">茶品品鉴</a></li>
+          <li><a href="#topic">茶道茶艺</a></li>
+          <li><a href="#topic">茶叶储存</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="mailto:hello@yipinge-forum.example">联系编辑部</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2016–2026 全国茶楼一品阁论坛 · 保留所有权利</span>
+      <span>内容由茶友共同维护，更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 900){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('.tag-btn');
+  var cards = document.querySelectorAll('.post-card');
+  var hint = document.getElementById('resultHint');
+  var emptyHint = document.getElementById('emptyHint');
+
+  function applyFilter(tag){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (tag === 'all') || (card.dataset.tag === tag);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+    hint.textContent = visible === 0
+      ? '没有匹配的话题，试试其他标签。'
+      : '当前显示「' + (tag === 'all' ? '全部话题' : document.querySelector('.tag-btn[data-filter="'+tag+'"]').textContent) + '」，共 ' + visible + ' 篇精选内容。';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter(btn.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      showToast('请输入茶楼、茶品或话题关键词');
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      document.querySelector('.tag-btn[data-filter="all"]').classList.add('active');
+      applyFilter('all');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    filterBtns.forEach(function(b){ b.classList.remove('active'); });
+    hint.textContent = visible === 0
+      ? '没有找到与「' + searchInput.value.trim() + '」相关的话题。'
+      : '搜索「' + searchInput.value.trim() + '」找到 ' + visible + ' 篇相关内容。';
+    emptyHint.hidden = visible !== 0;
+    document.getElementById('topic').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      count = liked ? count + 1 : count - 1;
+      btn.dataset.count = count;
+      span.textContent = count;
+      showToast(liked ? '已为这篇品鉴笔记点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入我的茶楼收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  window.submitComment = function(btn){
+    var drawer = btn.closest('.comment-drawer');
+    var textarea = drawer.querySelector('textarea');
+    var text = textarea.value.trim();
+    if(!text){
+      showToast('请先写下你的看法');
+      return;
+    }
+    var list = drawer.querySelector('.comment-list');
+    var li = document.createElement('li');
+    li.innerHTML = '<strong>茶友「访客」：</strong>' + text.replace(/[<>&]/g, function(c){
+      return {'<':'&lt;','>':'&gt;','&':'&amp;'}[c];
+    });
+    list.appendChild(li);
+    textarea.value = '';
+    showToast('评论已发布，感谢你的分享');
+  };
+  document.querySelectorAll('.comment-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var body = btn.closest('.post-body');
+      var drawer = body.querySelector('.comment-drawer');
+      var open = drawer.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '💬 收起评论' : '💬 评论';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  window.showToast = function(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  };
+
+  /* 复制链接 */
+  window.copyLink = function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给茶友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  };
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
